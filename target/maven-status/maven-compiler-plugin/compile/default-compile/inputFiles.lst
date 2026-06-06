@@ -1,0 +1,12 @@
+/Users/soyunlee/Documents/ProgrammingStudies/2026/ticketing/src/main/java/com/example/ticketing/repository/TicketRepository.java
+/Users/soyunlee/Documents/ProgrammingStudies/2026/ticketing/src/main/java/com/example/ticketing/service/ConcertService.java
+/Users/soyunlee/Documents/ProgrammingStudies/2026/ticketing/src/main/java/com/example/ticketing/service/TicketService.java
+/Users/soyunlee/Documents/ProgrammingStudies/2026/ticketing/src/main/java/com/example/ticketing/dto/ConcertRequestDto.java
+/Users/soyunlee/Documents/ProgrammingStudies/2026/ticketing/src/main/java/com/example/ticketing/repository/ConcertRepository.java
+/Users/soyunlee/Documents/ProgrammingStudies/2026/ticketing/src/main/java/com/example/ticketing/entity/Concert.java
+/Users/soyunlee/Documents/ProgrammingStudies/2026/ticketing/src/main/java/com/example/ticketing/controller/TicketContoller.java
+/Users/soyunlee/Documents/ProgrammingStudies/2026/ticketing/src/main/java/com/example/ticketing/entity/Ticket.java
+/Users/soyunlee/Documents/ProgrammingStudies/2026/ticketing/src/main/java/com/example/ticketing/TicketingApplication.java
+/Users/soyunlee/Documents/ProgrammingStudies/2026/ticketing/src/main/java/com/example/ticketing/entity/User.java
+/Users/soyunlee/Documents/ProgrammingStudies/2026/ticketing/src/main/java/com/example/ticketing/controller/ConcertController.java
+/Users/soyunlee/Documents/ProgrammingStudies/2026/ticketing/src/main/java/com/example/ticketing/service/RedisTestController.java

@@ -1,0 +1,16 @@
+-------------------------------------------------------------------------------
+Test set: com.example.ticketing.ticketingTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 4.667 s <<< FAILURE! -- in com.example.ticketing.ticketingTest
+com.example.ticketing.ticketingTest.대규모_동시_예매_테스트 -- Time elapsed: 0.921 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+
+expected: 100
+ but was: 101
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at com.example.ticketing.ticketingTest.대규모_동시_예매_테스트(ticketingTest.java:60)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+

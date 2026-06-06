@@ -1,0 +1,2944 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.example.ticketing.ticketingTest" time="4.667" tests="1" errors="0" skipped="0" failures="1">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/soyunlee/Documents/ProgrammingStudies/2026/ticketing/target/test-classes:/Users/soyunlee/Documents/ProgrammingStudies/2026/ticketing/target/classes:/Users/soyunlee/.m2/repository/org/springframework/boot/spring-boot-starter-web/3.2.5/spring-boot-starter-web-3.2.5.jar:/Users/soyunlee/.m2/repository/org/springframework/boot/spring-boot-starter/3.2.5/spring-boot-starter-3.2.5.jar:/Users/soyunlee/.m2/repository/org/springframework/boot/spring-boot/3.2.5/spring-boot-3.2.5.jar:/Users/soyunlee/.m2/repository/org/springframework/boot/spring-boot-autoconfigure/3.2.5/spring-boot-autoconfigure-3.2.5.jar:/Users/soyunlee/.m2/repository/org/springframework/boot/spring-boot-starter-logging/3.2.5/spring-boot-starter-logging-3.2.5.jar:/Users/soyunlee/.m2/repository/ch/qos/logback/logback-classic/1.4.14/logback-classic-1.4.14.jar:/Users/soyunlee/.m2/repository/ch/qos/logback/logback-core/1.4.14/logback-core-1.4.14.jar:/Users/soyunlee/.m2/repository/org/apache/logging/log4j/log4j-to-slf4j/2.21.1/log4j-to-slf4j-2.21.1.jar:/Users/soyunlee/.m2/repository/org/apache/logging/log4j/log4j-api/2.21.1/log4j-api-2.21.1.jar:/Users/soyunlee/.m2/repository/org/slf4j/jul-to-slf4j/2.0.13/jul-to-slf4j-2.0.13.jar:/Users/soyunlee/.m2/repository/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar:/Users/soyunlee/.m2/repository/org/yaml/snakeyaml/2.2/snakeyaml-2.2.jar:/Users/soyunlee/.m2/repository/org/springframework/boot/spring-boot-starter-json/3.2.5/spring-boot-starter-json-3.2.5.jar:/Users/soyunlee/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.15.4/jackson-databind-2.15.4.jar:/Users/soyunlee/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.15.4/jackson-annotations-2.15.4.jar:/Users/soyunlee/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.15.4/jackson-core-2.15.4.jar:/Users/soyunlee/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.15.4/jackson-datatype-jdk8-2.15.4.jar:/Users/soyunlee/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.15.4/jackson-datatype-jsr310-2.15.4.jar:/Users/soyunlee/.m2/repository/com/fasterxml/jackson/module/jackson-module-parameter-names/2.15.4/jackson-module-parameter-names-2.15.4.jar:/Users/soyunlee/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat/3.2.5/spring-boot-starter-tomcat-3.2.5.jar:/Users/soyunlee/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.20/tomcat-embed-core-10.1.20.jar:/Users/soyunlee/.m2/repository/org/apache/tomcat/embed/tomcat-embed-el/10.1.20/tomcat-embed-el-10.1.20.jar:/Users/soyunlee/.m2/repository/org/apache/tomcat/embed/tomcat-embed-websocket/10.1.20/tomcat-embed-websocket-10.1.20.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-web/6.1.6/spring-web-6.1.6.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-beans/6.1.6/spring-beans-6.1.6.jar:/Users/soyunlee/.m2/repository/io/micrometer/micrometer-observation/1.12.5/micrometer-observation-1.12.5.jar:/Users/soyunlee/.m2/repository/io/micrometer/micrometer-commons/1.12.5/micrometer-commons-1.12.5.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-webmvc/6.1.6/spring-webmvc-6.1.6.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-aop/6.1.6/spring-aop-6.1.6.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-context/6.1.6/spring-context-6.1.6.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-expression/6.1.6/spring-expression-6.1.6.jar:/Users/soyunlee/.m2/repository/org/springframework/boot/spring-boot-starter-data-jpa/3.2.5/spring-boot-starter-data-jpa-3.2.5.jar:/Users/soyunlee/.m2/repository/org/springframework/boot/spring-boot-starter-aop/3.2.5/spring-boot-starter-aop-3.2.5.jar:/Users/soyunlee/.m2/repository/org/aspectj/aspectjweaver/1.9.22/aspectjweaver-1.9.22.jar:/Users/soyunlee/.m2/repository/org/springframework/boot/spring-boot-starter-jdbc/3.2.5/spring-boot-starter-jdbc-3.2.5.jar:/Users/soyunlee/.m2/repository/com/zaxxer/HikariCP/5.0.1/HikariCP-5.0.1.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-jdbc/6.1.6/spring-jdbc-6.1.6.jar:/Users/soyunlee/.m2/repository/org/hibernate/orm/hibernate-core/6.4.4.Final/hibernate-core-6.4.4.Final.jar:/Users/soyunlee/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.1.0/jakarta.persistence-api-3.1.0.jar:/Users/soyunlee/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar:/Users/soyunlee/.m2/repository/org/jboss/logging/jboss-logging/3.5.3.Final/jboss-logging-3.5.3.Final.jar:/Users/soyunlee/.m2/repository/org/hibernate/common/hibernate-commons-annotations/6.0.6.Final/hibernate-commons-annotations-6.0.6.Final.jar:/Users/soyunlee/.m2/repository/io/smallrye/jandex/3.1.2/jandex-3.1.2.jar:/Users/soyunlee/.m2/repository/com/fasterxml/classmate/1.6.0/classmate-1.6.0.jar:/Users/soyunlee/.m2/repository/net/bytebuddy/byte-buddy/1.14.13/byte-buddy-1.14.13.jar:/Users/soyunlee/.m2/repository/org/glassfish/jaxb/jaxb-runtime/4.0.5/jaxb-runtime-4.0.5.jar:/Users/soyunlee/.m2/repository/org/glassfish/jaxb/jaxb-core/4.0.5/jaxb-core-4.0.5.jar:/Users/soyunlee/.m2/repository/org/eclipse/angus/angus-activation/2.0.2/angus-activation-2.0.2.jar:/Users/soyunlee/.m2/repository/org/glassfish/jaxb/txw2/4.0.5/txw2-4.0.5.jar:/Users/soyunlee/.m2/repository/com/sun/istack/istack-commons-runtime/4.1.2/istack-commons-runtime-4.1.2.jar:/Users/soyunlee/.m2/repository/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar:/Users/soyunlee/.m2/repository/org/antlr/antlr4-runtime/4.13.0/antlr4-runtime-4.13.0.jar:/Users/soyunlee/.m2/repository/org/springframework/data/spring-data-jpa/3.2.5/spring-data-jpa-3.2.5.jar:/Users/soyunlee/.m2/repository/org/springframework/data/spring-data-commons/3.2.5/spring-data-commons-3.2.5.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-orm/6.1.6/spring-orm-6.1.6.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-tx/6.1.6/spring-tx-6.1.6.jar:/Users/soyunlee/.m2/repository/org/slf4j/slf4j-api/2.0.13/slf4j-api-2.0.13.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-aspects/6.1.6/spring-aspects-6.1.6.jar:/Users/soyunlee/.m2/repository/com/mysql/mysql-connector-j/8.3.0/mysql-connector-j-8.3.0.jar:/Users/soyunlee/.m2/repository/org/springframework/boot/spring-boot-starter-test/3.2.5/spring-boot-starter-test-3.2.5.jar:/Users/soyunlee/.m2/repository/org/springframework/boot/spring-boot-test/3.2.5/spring-boot-test-3.2.5.jar:/Users/soyunlee/.m2/repository/org/springframework/boot/spring-boot-test-autoconfigure/3.2.5/spring-boot-test-autoconfigure-3.2.5.jar:/Users/soyunlee/.m2/repository/com/jayway/jsonpath/json-path/2.9.0/json-path-2.9.0.jar:/Users/soyunlee/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/4.0.2/jakarta.xml.bind-api-4.0.2.jar:/Users/soyunlee/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.3/jakarta.activation-api-2.1.3.jar:/Users/soyunlee/.m2/repository/net/minidev/json-smart/2.5.1/json-smart-2.5.1.jar:/Users/soyunlee/.m2/repository/net/minidev/accessors-smart/2.5.1/accessors-smart-2.5.1.jar:/Users/soyunlee/.m2/repository/org/ow2/asm/asm/9.6/asm-9.6.jar:/Users/soyunlee/.m2/repository/org/assertj/assertj-core/3.24.2/assertj-core-3.24.2.jar:/Users/soyunlee/.m2/repository/org/awaitility/awaitility/4.2.1/awaitility-4.2.1.jar:/Users/soyunlee/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/Users/soyunlee/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.2/junit-jupiter-5.10.2.jar:/Users/soyunlee/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.2/junit-jupiter-api-5.10.2.jar:/Users/soyunlee/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/soyunlee/.m2/repository/org/junit/platform/junit-platform-commons/1.10.2/junit-platform-commons-1.10.2.jar:/Users/soyunlee/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/soyunlee/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.2/junit-jupiter-params-5.10.2.jar:/Users/soyunlee/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.2/junit-jupiter-engine-5.10.2.jar:/Users/soyunlee/.m2/repository/org/junit/platform/junit-platform-engine/1.10.2/junit-platform-engine-1.10.2.jar:/Users/soyunlee/.m2/repository/org/mockito/mockito-core/5.7.0/mockito-core-5.7.0.jar:/Users/soyunlee/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.13/byte-buddy-agent-1.14.13.jar:/Users/soyunlee/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/Users/soyunlee/.m2/repository/org/mockito/mockito-junit-jupiter/5.7.0/mockito-junit-jupiter-5.7.0.jar:/Users/soyunlee/.m2/repository/org/skyscreamer/jsonassert/1.5.1/jsonassert-1.5.1.jar:/Users/soyunlee/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-core/6.1.6/spring-core-6.1.6.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-jcl/6.1.6/spring-jcl-6.1.6.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-test/6.1.6/spring-test-6.1.6.jar:/Users/soyunlee/.m2/repository/org/xmlunit/xmlunit-core/2.9.1/xmlunit-core-2.9.1.jar:/Users/soyunlee/.m2/repository/org/springframework/boot/spring-boot-starter-data-redis/3.2.5/spring-boot-starter-data-redis-3.2.5.jar:/Users/soyunlee/.m2/repository/io/lettuce/lettuce-core/6.3.2.RELEASE/lettuce-core-6.3.2.RELEASE.jar:/Users/soyunlee/.m2/repository/io/netty/netty-common/4.1.109.Final/netty-common-4.1.109.Final.jar:/Users/soyunlee/.m2/repository/io/netty/netty-handler/4.1.109.Final/netty-handler-4.1.109.Final.jar:/Users/soyunlee/.m2/repository/io/netty/netty-resolver/4.1.109.Final/netty-resolver-4.1.109.Final.jar:/Users/soyunlee/.m2/repository/io/netty/netty-buffer/4.1.109.Final/netty-buffer-4.1.109.Final.jar:/Users/soyunlee/.m2/repository/io/netty/netty-transport-native-unix-common/4.1.109.Final/netty-transport-native-unix-common-4.1.109.Final.jar:/Users/soyunlee/.m2/repository/io/netty/netty-codec/4.1.109.Final/netty-codec-4.1.109.Final.jar:/Users/soyunlee/.m2/repository/io/netty/netty-transport/4.1.109.Final/netty-transport-4.1.109.Final.jar:/Users/soyunlee/.m2/repository/io/projectreactor/reactor-core/3.6.5/reactor-core-3.6.5.jar:/Users/soyunlee/.m2/repository/org/reactivestreams/reactive-streams/1.0.4/reactive-streams-1.0.4.jar:/Users/soyunlee/.m2/repository/org/springframework/data/spring-data-redis/3.2.5/spring-data-redis-3.2.5.jar:/Users/soyunlee/.m2/repository/org/springframework/data/spring-data-keyvalue/3.2.5/spring-data-keyvalue-3.2.5.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-oxm/6.1.6/spring-oxm-6.1.6.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-context-support/6.1.6/spring-context-support-6.1.6.jar:/Users/soyunlee/.m2/repository/org/projectlombok/lombok/1.18.32/lombok-1.18.32.jar:"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Seoul"/>
+    <property name="org.jboss.logging.provider" value="slf4j"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="KR"/>
+    <property name="sun.boot.library.path" value="/Library/Java/JavaVirtualMachines/jdk-21.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/soyunlee/Documents/ProgrammingStudies/2026/ticketing/target/surefire/surefirebooter-20260526223745615_3.jar /Users/soyunlee/Documents/ProgrammingStudies/2026/ticketing/target/surefire 2026-05-26T22-37-45_550-jvmRun1 surefire-20260526223745615_1tmp surefire_0-20260526223745615_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16|127.0.0.1:21300|*.127.0.0.1:21300|localhost|*.localhost"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/soyunlee/Documents/ProgrammingStudies/2026/ticketing/target/test-classes:/Users/soyunlee/Documents/ProgrammingStudies/2026/ticketing/target/classes:/Users/soyunlee/.m2/repository/org/springframework/boot/spring-boot-starter-web/3.2.5/spring-boot-starter-web-3.2.5.jar:/Users/soyunlee/.m2/repository/org/springframework/boot/spring-boot-starter/3.2.5/spring-boot-starter-3.2.5.jar:/Users/soyunlee/.m2/repository/org/springframework/boot/spring-boot/3.2.5/spring-boot-3.2.5.jar:/Users/soyunlee/.m2/repository/org/springframework/boot/spring-boot-autoconfigure/3.2.5/spring-boot-autoconfigure-3.2.5.jar:/Users/soyunlee/.m2/repository/org/springframework/boot/spring-boot-starter-logging/3.2.5/spring-boot-starter-logging-3.2.5.jar:/Users/soyunlee/.m2/repository/ch/qos/logback/logback-classic/1.4.14/logback-classic-1.4.14.jar:/Users/soyunlee/.m2/repository/ch/qos/logback/logback-core/1.4.14/logback-core-1.4.14.jar:/Users/soyunlee/.m2/repository/org/apache/logging/log4j/log4j-to-slf4j/2.21.1/log4j-to-slf4j-2.21.1.jar:/Users/soyunlee/.m2/repository/org/apache/logging/log4j/log4j-api/2.21.1/log4j-api-2.21.1.jar:/Users/soyunlee/.m2/repository/org/slf4j/jul-to-slf4j/2.0.13/jul-to-slf4j-2.0.13.jar:/Users/soyunlee/.m2/repository/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar:/Users/soyunlee/.m2/repository/org/yaml/snakeyaml/2.2/snakeyaml-2.2.jar:/Users/soyunlee/.m2/repository/org/springframework/boot/spring-boot-starter-json/3.2.5/spring-boot-starter-json-3.2.5.jar:/Users/soyunlee/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.15.4/jackson-databind-2.15.4.jar:/Users/soyunlee/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.15.4/jackson-annotations-2.15.4.jar:/Users/soyunlee/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.15.4/jackson-core-2.15.4.jar:/Users/soyunlee/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.15.4/jackson-datatype-jdk8-2.15.4.jar:/Users/soyunlee/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.15.4/jackson-datatype-jsr310-2.15.4.jar:/Users/soyunlee/.m2/repository/com/fasterxml/jackson/module/jackson-module-parameter-names/2.15.4/jackson-module-parameter-names-2.15.4.jar:/Users/soyunlee/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat/3.2.5/spring-boot-starter-tomcat-3.2.5.jar:/Users/soyunlee/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.20/tomcat-embed-core-10.1.20.jar:/Users/soyunlee/.m2/repository/org/apache/tomcat/embed/tomcat-embed-el/10.1.20/tomcat-embed-el-10.1.20.jar:/Users/soyunlee/.m2/repository/org/apache/tomcat/embed/tomcat-embed-websocket/10.1.20/tomcat-embed-websocket-10.1.20.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-web/6.1.6/spring-web-6.1.6.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-beans/6.1.6/spring-beans-6.1.6.jar:/Users/soyunlee/.m2/repository/io/micrometer/micrometer-observation/1.12.5/micrometer-observation-1.12.5.jar:/Users/soyunlee/.m2/repository/io/micrometer/micrometer-commons/1.12.5/micrometer-commons-1.12.5.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-webmvc/6.1.6/spring-webmvc-6.1.6.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-aop/6.1.6/spring-aop-6.1.6.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-context/6.1.6/spring-context-6.1.6.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-expression/6.1.6/spring-expression-6.1.6.jar:/Users/soyunlee/.m2/repository/org/springframework/boot/spring-boot-starter-data-jpa/3.2.5/spring-boot-starter-data-jpa-3.2.5.jar:/Users/soyunlee/.m2/repository/org/springframework/boot/spring-boot-starter-aop/3.2.5/spring-boot-starter-aop-3.2.5.jar:/Users/soyunlee/.m2/repository/org/aspectj/aspectjweaver/1.9.22/aspectjweaver-1.9.22.jar:/Users/soyunlee/.m2/repository/org/springframework/boot/spring-boot-starter-jdbc/3.2.5/spring-boot-starter-jdbc-3.2.5.jar:/Users/soyunlee/.m2/repository/com/zaxxer/HikariCP/5.0.1/HikariCP-5.0.1.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-jdbc/6.1.6/spring-jdbc-6.1.6.jar:/Users/soyunlee/.m2/repository/org/hibernate/orm/hibernate-core/6.4.4.Final/hibernate-core-6.4.4.Final.jar:/Users/soyunlee/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.1.0/jakarta.persistence-api-3.1.0.jar:/Users/soyunlee/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar:/Users/soyunlee/.m2/repository/org/jboss/logging/jboss-logging/3.5.3.Final/jboss-logging-3.5.3.Final.jar:/Users/soyunlee/.m2/repository/org/hibernate/common/hibernate-commons-annotations/6.0.6.Final/hibernate-commons-annotations-6.0.6.Final.jar:/Users/soyunlee/.m2/repository/io/smallrye/jandex/3.1.2/jandex-3.1.2.jar:/Users/soyunlee/.m2/repository/com/fasterxml/classmate/1.6.0/classmate-1.6.0.jar:/Users/soyunlee/.m2/repository/net/bytebuddy/byte-buddy/1.14.13/byte-buddy-1.14.13.jar:/Users/soyunlee/.m2/repository/org/glassfish/jaxb/jaxb-runtime/4.0.5/jaxb-runtime-4.0.5.jar:/Users/soyunlee/.m2/repository/org/glassfish/jaxb/jaxb-core/4.0.5/jaxb-core-4.0.5.jar:/Users/soyunlee/.m2/repository/org/eclipse/angus/angus-activation/2.0.2/angus-activation-2.0.2.jar:/Users/soyunlee/.m2/repository/org/glassfish/jaxb/txw2/4.0.5/txw2-4.0.5.jar:/Users/soyunlee/.m2/repository/com/sun/istack/istack-commons-runtime/4.1.2/istack-commons-runtime-4.1.2.jar:/Users/soyunlee/.m2/repository/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar:/Users/soyunlee/.m2/repository/org/antlr/antlr4-runtime/4.13.0/antlr4-runtime-4.13.0.jar:/Users/soyunlee/.m2/repository/org/springframework/data/spring-data-jpa/3.2.5/spring-data-jpa-3.2.5.jar:/Users/soyunlee/.m2/repository/org/springframework/data/spring-data-commons/3.2.5/spring-data-commons-3.2.5.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-orm/6.1.6/spring-orm-6.1.6.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-tx/6.1.6/spring-tx-6.1.6.jar:/Users/soyunlee/.m2/repository/org/slf4j/slf4j-api/2.0.13/slf4j-api-2.0.13.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-aspects/6.1.6/spring-aspects-6.1.6.jar:/Users/soyunlee/.m2/repository/com/mysql/mysql-connector-j/8.3.0/mysql-connector-j-8.3.0.jar:/Users/soyunlee/.m2/repository/org/springframework/boot/spring-boot-starter-test/3.2.5/spring-boot-starter-test-3.2.5.jar:/Users/soyunlee/.m2/repository/org/springframework/boot/spring-boot-test/3.2.5/spring-boot-test-3.2.5.jar:/Users/soyunlee/.m2/repository/org/springframework/boot/spring-boot-test-autoconfigure/3.2.5/spring-boot-test-autoconfigure-3.2.5.jar:/Users/soyunlee/.m2/repository/com/jayway/jsonpath/json-path/2.9.0/json-path-2.9.0.jar:/Users/soyunlee/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/4.0.2/jakarta.xml.bind-api-4.0.2.jar:/Users/soyunlee/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.3/jakarta.activation-api-2.1.3.jar:/Users/soyunlee/.m2/repository/net/minidev/json-smart/2.5.1/json-smart-2.5.1.jar:/Users/soyunlee/.m2/repository/net/minidev/accessors-smart/2.5.1/accessors-smart-2.5.1.jar:/Users/soyunlee/.m2/repository/org/ow2/asm/asm/9.6/asm-9.6.jar:/Users/soyunlee/.m2/repository/org/assertj/assertj-core/3.24.2/assertj-core-3.24.2.jar:/Users/soyunlee/.m2/repository/org/awaitility/awaitility/4.2.1/awaitility-4.2.1.jar:/Users/soyunlee/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/Users/soyunlee/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.2/junit-jupiter-5.10.2.jar:/Users/soyunlee/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.2/junit-jupiter-api-5.10.2.jar:/Users/soyunlee/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/soyunlee/.m2/repository/org/junit/platform/junit-platform-commons/1.10.2/junit-platform-commons-1.10.2.jar:/Users/soyunlee/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/soyunlee/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.2/junit-jupiter-params-5.10.2.jar:/Users/soyunlee/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.2/junit-jupiter-engine-5.10.2.jar:/Users/soyunlee/.m2/repository/org/junit/platform/junit-platform-engine/1.10.2/junit-platform-engine-1.10.2.jar:/Users/soyunlee/.m2/repository/org/mockito/mockito-core/5.7.0/mockito-core-5.7.0.jar:/Users/soyunlee/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.13/byte-buddy-agent-1.14.13.jar:/Users/soyunlee/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/Users/soyunlee/.m2/repository/org/mockito/mockito-junit-jupiter/5.7.0/mockito-junit-jupiter-5.7.0.jar:/Users/soyunlee/.m2/repository/org/skyscreamer/jsonassert/1.5.1/jsonassert-1.5.1.jar:/Users/soyunlee/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-core/6.1.6/spring-core-6.1.6.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-jcl/6.1.6/spring-jcl-6.1.6.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-test/6.1.6/spring-test-6.1.6.jar:/Users/soyunlee/.m2/repository/org/xmlunit/xmlunit-core/2.9.1/xmlunit-core-2.9.1.jar:/Users/soyunlee/.m2/repository/org/springframework/boot/spring-boot-starter-data-redis/3.2.5/spring-boot-starter-data-redis-3.2.5.jar:/Users/soyunlee/.m2/repository/io/lettuce/lettuce-core/6.3.2.RELEASE/lettuce-core-6.3.2.RELEASE.jar:/Users/soyunlee/.m2/repository/io/netty/netty-common/4.1.109.Final/netty-common-4.1.109.Final.jar:/Users/soyunlee/.m2/repository/io/netty/netty-handler/4.1.109.Final/netty-handler-4.1.109.Final.jar:/Users/soyunlee/.m2/repository/io/netty/netty-resolver/4.1.109.Final/netty-resolver-4.1.109.Final.jar:/Users/soyunlee/.m2/repository/io/netty/netty-buffer/4.1.109.Final/netty-buffer-4.1.109.Final.jar:/Users/soyunlee/.m2/repository/io/netty/netty-transport-native-unix-common/4.1.109.Final/netty-transport-native-unix-common-4.1.109.Final.jar:/Users/soyunlee/.m2/repository/io/netty/netty-codec/4.1.109.Final/netty-codec-4.1.109.Final.jar:/Users/soyunlee/.m2/repository/io/netty/netty-transport/4.1.109.Final/netty-transport-4.1.109.Final.jar:/Users/soyunlee/.m2/repository/io/projectreactor/reactor-core/3.6.5/reactor-core-3.6.5.jar:/Users/soyunlee/.m2/repository/org/reactivestreams/reactive-streams/1.0.4/reactive-streams-1.0.4.jar:/Users/soyunlee/.m2/repository/org/springframework/data/spring-data-redis/3.2.5/spring-data-redis-3.2.5.jar:/Users/soyunlee/.m2/repository/org/springframework/data/spring-data-keyvalue/3.2.5/spring-data-keyvalue-3.2.5.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-oxm/6.1.6/spring-oxm-6.1.6.jar:/Users/soyunlee/.m2/repository/org/springframework/spring-context-support/6.1.6/spring-context-support-6.1.6.jar:/Users/soyunlee/.m2/repository/org/projectlombok/lombok/1.18.32/lombok-1.18.32.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/soyunlee"/>
+    <property name="user.language" value="ko"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2024-01-16"/>
+    <property name="java.home" value="/Library/Java/JavaVirtualMachines/jdk-21.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/soyunlee/Documents/ProgrammingStudies/2026/ticketing"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="FILE_LOG_CHARSET" value="UTF-8"/>
+    <property name="java.awt.headless" value="true"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/soyunlee/Documents/ProgrammingStudies/2026/ticketing/target/surefire/surefirebooter-20260526223745615_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16|127.0.0.1:21300|*.127.0.0.1:21300|localhost|*.localhost"/>
+    <property name="java.runtime.version" value="21.0.2+13-LTS-58"/>
+    <property name="user.name" value="soyunlee"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="14.6.1"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="/Users/soyunlee/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="/var/folders/kp/374xr7m10qv4hzkpfn3b5x680000gn/T/"/>
+    <property name="idea.version" value="2023.2.1"/>
+    <property name="com.zaxxer.hikari.pool_number" value="1"/>
+    <property name="java.version" value="21.0.2"/>
+    <property name="user.dir" value="/Users/soyunlee/Documents/ProgrammingStudies/2026/ticketing"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="PID" value="21568"/>
+    <property name="CONSOLE_LOG_CHARSET" value="UTF-8"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/soyunlee/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.2+13-LTS-58"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16|127.0.0.1:21300|*.127.0.0.1:21300|localhost|*.localhost"/>
+    <property name="java.class.version" value="65.0"/>
+    <property name="LOGGED_APPLICATION_NAME" value="[ticketing] "/>
+  </properties>
+  <testcase name="대규모_동시_예매_테스트" classname="com.example.ticketing.ticketingTest" time="0.921">
+    <failure message="&#10;expected: 100&#10; but was: 101" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+
+expected: 100
+ but was: 101
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at com.example.ticketing.ticketingTest.대규모_동시_예매_테스트(ticketingTest.java:60)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+    <system-out><![CDATA[22:37:46.183 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.ticketing.ticketingTest]: ticketingTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+22:37:46.247 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.ticketing.TicketingApplication for test class com.example.ticketing.ticketingTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-05-26T22:37:46.804+09:00  INFO 21568 --- [ticketing] [           main] com.example.ticketing.ticketingTest      : Starting ticketingTest using Java 21.0.2 with PID 21568 (started by soyunlee in /Users/soyunlee/Documents/ProgrammingStudies/2026/ticketing)
+2026-05-26T22:37:46.806+09:00  INFO 21568 --- [ticketing] [           main] com.example.ticketing.ticketingTest      : No active profile set, falling back to 1 default profile: "default"
+2026-05-26T22:37:47.384+09:00  INFO 21568 --- [ticketing] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-05-26T22:37:47.385+09:00  INFO 21568 --- [ticketing] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-26T22:37:47.477+09:00  INFO 21568 --- [ticketing] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 87 ms. Found 2 JPA repository interfaces.
+2026-05-26T22:37:47.492+09:00  INFO 21568 --- [ticketing] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-05-26T22:37:47.493+09:00  INFO 21568 --- [ticketing] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-05-26T22:37:47.502+09:00  INFO 21568 --- [ticketing] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.ticketing.repository.ConcertRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-05-26T22:37:47.503+09:00  INFO 21568 --- [ticketing] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.example.ticketing.repository.TicketRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-05-26T22:37:47.503+09:00  INFO 21568 --- [ticketing] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 3 ms. Found 0 Redis repository interfaces.
+2026-05-26T22:37:47.826+09:00  INFO 21568 --- [ticketing] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-26T22:37:47.865+09:00  INFO 21568 --- [ticketing] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-05-26T22:37:47.890+09:00  INFO 21568 --- [ticketing] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-26T22:37:48.052+09:00  INFO 21568 --- [ticketing] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-26T22:37:48.069+09:00  INFO 21568 --- [ticketing] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-26T22:37:48.211+09:00  INFO 21568 --- [ticketing] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@36f6d25c
+2026-05-26T22:37:48.213+09:00  INFO 21568 --- [ticketing] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-26T22:37:48.893+09:00  INFO 21568 --- [ticketing] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-26T22:37:48.932+09:00  INFO 21568 --- [ticketing] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-26T22:37:49.439+09:00  WARN 21568 --- [ticketing] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-26T22:37:49.766+09:00  INFO 21568 --- [ticketing] [           main] com.example.ticketing.ticketingTest      : Started ticketingTest in 3.428 seconds (process running for 4.076)
+Concert ID: 1
+Concert ID: 1
+User ID: user_35
+User ID: user_39
+Concert ID: 1
+User ID: user_26
+Concert ID: 1
+User ID: user_3
+Concert ID: 1
+User ID: user_33
+Concert ID: 1
+User ID: user_19
+Concert ID: 1
+User ID: user_46
+Concert ID: 1
+User ID: user_11
+Concert ID: 1
+User ID: user_45
+Concert ID: 1
+User ID: user_27
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.413+09:00 TRACE 21568 --- [ticketing] [pool-4-thread-4] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.413+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-36] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.413+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-34] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.413+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-40] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.413+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-28] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.413+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-20] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.413+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-27] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.413+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-12] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.413+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-46] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.413+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-47] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.446+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-36] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.447+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-20] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.447+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-34] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.447+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-12] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.447+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-40] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.447+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-46] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.447+09:00 TRACE 21568 --- [ticketing] [pool-4-thread-4] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.448+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-27] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.449+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-28] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.450+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-47] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+reservedTickets: 101
+reservedTickets: 101
+totalSeats: 100
+totalSeats: 100
+totalSeats: 100
+reservedTickets: 101
+reservedTickets: 101
+remainingSeats: -1
+remainingSeats: -1
+remainingSeats: -1
+totalSeats: 100
+totalSeats: 100
+remainingSeats: -1
+remainingSeats: -1
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+reservedTickets: 101
+totalSeats: 100
+reservedTickets: 101
+reservedTickets: 101
+remainingSeats: -1
+totalSeats: 100
+totalSeats: 100
+remainingSeats: -1
+remainingSeats: -1
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+User: user_46, Result: 매진되었습니다.
+User: user_19, Result: 매진되었습니다.
+User: user_11, Result: 매진되었습니다.
+User: user_26, Result: 매진되었습니다.
+User: user_33, Result: 매진되었습니다.
+User: user_45, Result: 매진되었습니다.
+User: user_27, Result: 매진되었습니다.
+User: user_39, Result: 매진되었습니다.
+User: user_35, Result: 매진되었습니다.
+User: user_3, Result: 매진되었습니다.
+Concert ID: 1
+User ID: user_0
+Concert ID: 1
+User ID: user_4
+Concert ID: 1
+User ID: user_31
+Concert ID: 1
+User ID: user_20
+Concert ID: 1
+User ID: user_21
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.468+09:00 TRACE 21568 --- [ticketing] [pool-4-thread-1] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Concert ID: 1
+Concert ID: 1
+2026-05-26T22:37:50.469+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-32] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User ID: user_1
+User ID: user_44
+Concert ID: 1
+User ID: user_43
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Concert ID: 1
+Concert ID: 1
+User ID: user_16
+User ID: user_22
+2026-05-26T22:37:50.469+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-45] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.470+09:00 TRACE 21568 --- [ticketing] [pool-4-thread-5] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.470+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-23] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.470+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-44] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.471+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-32] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.470+09:00 TRACE 21568 --- [ticketing] [pool-4-thread-1] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.471+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-45] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.472+09:00 TRACE 21568 --- [ticketing] [pool-4-thread-2] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.472+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-21] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.473+09:00 TRACE 21568 --- [ticketing] [pool-4-thread-5] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.473+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-23] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.471+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-17] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.473+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-44] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.474+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-22] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.474+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-21] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.475+09:00 TRACE 21568 --- [ticketing] [pool-4-thread-2] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+2026-05-26T22:37:50.475+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-17] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User: user_31, Result: 매진되었습니다.
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+User: user_44, Result: 매진되었습니다.
+2026-05-26T22:37:50.477+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-22] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+User: user_4, Result: 매진되었습니다.
+Concert ID: 1
+User ID: user_32
+User: user_43, Result: 매진되었습니다.
+User: user_0, Result: 매진되었습니다.
+User: user_1, Result: 매진되었습니다.
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+User: user_22, Result: 매진되었습니다.
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.480+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-33] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User: user_16, Result: 매진되었습니다.
+Concert ID: 1
+User ID: user_7
+Concert ID: 1
+User ID: user_25
+Concert ID: 1
+User ID: user_47
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.482+09:00 TRACE 21568 --- [ticketing] [pool-4-thread-8] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Concert ID: 1
+User ID: user_5
+2026-05-26T22:37:50.482+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-48] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User: user_20, Result: 매진되었습니다.
+Concert ID: 1
+User ID: user_17
+Concert ID: 1
+User ID: user_8
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Concert ID: 1
+User ID: user_34
+2026-05-26T22:37:50.484+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-33] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User: user_21, Result: 매진되었습니다.
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.485+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-48] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.485+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-26] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.485+09:00 TRACE 21568 --- [ticketing] [pool-4-thread-8] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Concert ID: 1
+User ID: user_42
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.487+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-43] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.487+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-35] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.488+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-26] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.488+09:00 TRACE 21568 --- [ticketing] [pool-4-thread-9] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+2026-05-26T22:37:50.488+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-18] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.488+09:00 TRACE 21568 --- [ticketing] [pool-4-thread-6] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Concert ID: 1
+User ID: user_23
+2026-05-26T22:37:50.489+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-43] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.490+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-35] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.490+09:00 TRACE 21568 --- [ticketing] [pool-4-thread-9] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User: user_47, Result: 매진되었습니다.
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.491+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-18] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.490+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-24] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User: user_32, Result: 매진되었습니다.
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.492+09:00 TRACE 21568 --- [ticketing] [pool-4-thread-6] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+User: user_7, Result: 매진되었습니다.
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+User: user_25, Result: 매진되었습니다.
+Concert ID: 1
+User ID: user_14
+2026-05-26T22:37:50.495+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-24] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Concert ID: 1
+User ID: user_48
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.495+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-15] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Concert ID: 1
+User ID: user_29
+User: user_42, Result: 매진되었습니다.
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+User: user_8, Result: 매진되었습니다.
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.500+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-30] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.501+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-15] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Concert ID: 1
+User ID: user_6
+User: user_17, Result: 매진되었습니다.
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.502+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-49] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.505+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-30] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Concert ID: 1
+User ID: user_28
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.506+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-29] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Concert ID: 1
+User ID: user_37
+User: user_23, Result: 매진되었습니다.
+Concert ID: 1
+User ID: user_49
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+User: user_5, Result: 매진되었습니다.
+2026-05-26T22:37:50.507+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-49] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.507+09:00 TRACE 21568 --- [ticketing] [pool-4-thread-7] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.508+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-38] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User: user_34, Result: 매진되었습니다.
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.508+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-29] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.508+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-50] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Concert ID: 1
+User ID: user_30
+2026-05-26T22:37:50.510+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-38] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+User: user_14, Result: 매진되었습니다.
+Concert ID: 1
+User ID: user_38
+Concert ID: 1
+User ID: user_15
+2026-05-26T22:37:50.510+09:00 TRACE 21568 --- [ticketing] [pool-4-thread-7] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.511+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-39] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.510+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-31] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User: user_29, Result: 매진되었습니다.
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.511+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-50] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.512+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-16] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User: user_48, Result: 매진되었습니다.
+reservedTickets: 101
+totalSeats: 100
+Concert ID: 1
+remainingSeats: -1
+User ID: user_50
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.514+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-31] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+reservedTickets: 101
+totalSeats: 100
+2026-05-26T22:37:50.514+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-51] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User: user_37, Result: 매진되었습니다.
+remainingSeats: -1
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+User: user_28, Result: 매진되었습니다.
+2026-05-26T22:37:50.516+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-51] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Concert ID: 1
+User ID: user_36
+2026-05-26T22:37:50.514+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-39] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.517+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-16] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.518+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-37] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Concert ID: 1
+User ID: user_9
+Concert ID: 1
+User ID: user_18
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.519+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-10] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+totalSeats: 100
+User: user_6, Result: 매진되었습니다.
+remainingSeats: -1
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+reservedTickets: 101
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+2026-05-26T22:37:50.520+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-19] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+totalSeats: 100
+remainingSeats: -1
+Concert ID: 1
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+User ID: user_10
+User: user_49, Result: 매진되었습니다.
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.521+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-37] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.521+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-10] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Concert ID: 1
+User ID: user_51
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.522+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-11] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.522+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-19] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User: user_30, Result: 매진되었습니다.
+2026-05-26T22:37:50.522+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-52] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User: user_50, Result: 매진되었습니다.
+User: user_15, Result: 매진되었습니다.
+Concert ID: 1
+User ID: user_24
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+User: user_38, Result: 매진되었습니다.
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+2026-05-26T22:37:50.523+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-25] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Concert ID: 1
+User ID: user_12
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.524+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-52] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Concert ID: 1
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+User ID: user_55
+2026-05-26T22:37:50.525+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-11] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Concert ID: 1
+2026-05-26T22:37:50.525+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-13] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User ID: user_53
+Concert ID: 1
+User ID: user_54
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.525+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-56] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User: user_9, Result: 매진되었습니다.
+User: user_36, Result: 매진되었습니다.
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+reservedTickets: 101
+2026-05-26T22:37:50.527+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-25] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+User: user_18, Result: 매진되었습니다.
+2026-05-26T22:37:50.528+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-13] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.528+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-55] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.529+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-54] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Concert ID: 1
+User ID: user_57
+2026-05-26T22:37:50.529+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-56] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Concert ID: 1
+User ID: user_40
+2026-05-26T22:37:50.530+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-58] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Concert ID: 1
+User ID: user_58
+User: user_51, Result: 매진되었습니다.
+2026-05-26T22:37:50.530+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-55] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.531+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-41] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.531+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-54] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User: user_10, Result: 매진되었습니다.
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+User: user_24, Result: 매진되었습니다.
+User: user_12, Result: 매진되었습니다.
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.532+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-59] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Concert ID: 1
+User ID: user_2
+2026-05-26T22:37:50.532+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-58] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Concert ID: 1
+User ID: user_59
+Concert ID: 1
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.533+09:00 TRACE 21568 --- [ticketing] [pool-4-thread-3] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User ID: user_52
+2026-05-26T22:37:50.533+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-41] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User: user_55, Result: 매진되었습니다.
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.534+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-53] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.534+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-60] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Concert ID: 1
+User ID: user_13
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.535+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-59] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+User: user_54, Result: 매진되었습니다.
+2026-05-26T22:37:50.535+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-14] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Concert ID: 1
+User ID: user_60
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.536+09:00 TRACE 21568 --- [ticketing] [pool-4-thread-3] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.536+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-53] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+User: user_53, Result: 매진되었습니다.
+2026-05-26T22:37:50.536+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-60] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.537+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-61] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+Concert ID: 1
+totalSeats: 100
+User ID: user_56
+remainingSeats: -1
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.537+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-14] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+User: user_40, Result: 매진되었습니다.
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Concert ID: 1
+User ID: user_61
+2026-05-26T22:37:50.538+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-57] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+User: user_57, Result: 매진되었습니다.
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.538+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-61] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User: user_58, Result: 매진되었습니다.
+2026-05-26T22:37:50.538+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-62] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Concert ID: 1
+User ID: user_41
+User: user_52, Result: 매진되었습니다.
+User: user_2, Result: 매진되었습니다.
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Concert ID: 1
+User ID: user_62
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.540+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-57] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.540+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-42] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+User: user_59, Result: 매진되었습니다.
+2026-05-26T22:37:50.540+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-62] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.540+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-63] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Concert ID: 1
+User ID: user_63
+reservedTickets: 101
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.541+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-64] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Concert ID: 1
+User ID: user_65
+Concert ID: 1
+User ID: user_64
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+User: user_13, Result: 매진되었습니다.
+Concert ID: 1
+User ID: user_66
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.541+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-42] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.542+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-66] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+User: user_60, Result: 매진되었습니다.
+2026-05-26T22:37:50.542+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-67] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.543+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-63] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.543+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-65] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.543+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-64] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+User: user_56, Result: 매진되었습니다.
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.544+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-66] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Concert ID: 1
+User ID: user_67
+2026-05-26T22:37:50.545+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-67] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Concert ID: 1
+User ID: user_68
+2026-05-26T22:37:50.545+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-65] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+User: user_61, Result: 매진되었습니다.
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.545+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-68] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.546+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-69] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Concert ID: 1
+User ID: user_70
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+2026-05-26T22:37:50.548+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-71] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User: user_41, Result: 매진되었습니다.
+User: user_62, Result: 매진되었습니다.
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.548+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-68] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.549+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-69] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Concert ID: 1
+User ID: user_69
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.550+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-70] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User: user_63, Result: 매진되었습니다.
+User: user_64, Result: 매진되었습니다.
+User: user_65, Result: 매진되었습니다.
+Concert ID: 1
+User ID: user_71
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.553+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-71] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.553+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-72] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User: user_66, Result: 매진되었습니다.
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.557+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-70] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Concert ID: 1
+User ID: user_73
+Concert ID: 1
+User ID: user_75
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.562+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-76] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.562+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-72] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Concert ID: 1
+User ID: user_74
+Concert ID: 1
+User ID: user_76
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+User: user_67, Result: 매진되었습니다.
+User: user_68, Result: 매진되었습니다.
+Concert ID: 1
+2026-05-26T22:37:50.566+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-75] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+User ID: user_72
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.567+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-77] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.568+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-73] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.568+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-74] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.570+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-76] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.570+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-77] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.570+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-75] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.571+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-73] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Concert ID: 1
+User ID: user_78
+Concert ID: 1
+User ID: user_77
+2026-05-26T22:37:50.573+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-74] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User: user_70, Result: 매진되었습니다.
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+reservedTickets: 101
+totalSeats: 100
+reservedTickets: 101
+remainingSeats: -1
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.574+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-79] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.574+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-78] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User: user_69, Result: 매진되었습니다.
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+User: user_71, Result: 매진되었습니다.
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.577+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-79] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.578+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-78] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Concert ID: 1
+User ID: user_79
+User: user_75, Result: 매진되었습니다.
+User: user_76, Result: 매진되었습니다.
+Concert ID: 1
+User ID: user_80
+User: user_74, Result: 매진되었습니다.
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.579+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-80] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.579+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-81] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+User: user_72, Result: 매진되었습니다.
+Concert ID: 1
+User ID: user_81
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+User: user_73, Result: 매진되었습니다.
+Concert ID: 1
+Concert ID: 1
+User ID: user_83
+User ID: user_82
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.581+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-82] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.581+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-84] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+User: user_78, Result: 매진되었습니다.
+2026-05-26T22:37:50.581+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-80] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Concert ID: 1
+User ID: user_85
+2026-05-26T22:37:50.581+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-81] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Concert ID: 1
+User ID: user_84
+2026-05-26T22:37:50.582+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-86] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.583+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-83] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Concert ID: 1
+User ID: user_87
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Concert ID: 1
+User ID: user_86
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+reservedTickets: 101
+totalSeats: 100
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+remainingSeats: -1
+2026-05-26T22:37:50.585+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-87] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.584+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-88] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.586+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-86] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.586+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-82] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.584+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-85] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+User: user_77, Result: 매진되었습니다.
+2026-05-26T22:37:50.587+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-84] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.587+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-83] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.588+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-88] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+2026-05-26T22:37:50.589+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-87] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+User: user_79, Result: 매진되었습니다.
+2026-05-26T22:37:50.589+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-85] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User: user_80, Result: 매진되었습니다.
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Concert ID: 1
+User ID: user_89
+User: user_85, Result: 매진되었습니다.
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Concert ID: 1
+User ID: user_90
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.592+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-90] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Concert ID: 1
+User ID: user_88
+2026-05-26T22:37:50.593+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-91] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.593+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-89] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User: user_83, Result: 매진되었습니다.
+User: user_82, Result: 매진되었습니다.
+User: user_87, Result: 매진되었습니다.
+User: user_81, Result: 매진되었습니다.
+Concert ID: 1
+User ID: user_91
+User: user_86, Result: 매진되었습니다.
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+User: user_84, Result: 매진되었습니다.
+2026-05-26T22:37:50.595+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-90] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.595+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-89] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.595+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-92] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.595+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-91] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Concert ID: 1
+User ID: user_95
+Concert ID: 1
+Concert ID: 1
+User ID: user_96
+User ID: user_93
+Concert ID: 1
+User ID: user_92
+Concert ID: 1
+User ID: user_94
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Concert ID: 1
+User ID: user_97
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+2026-05-26T22:37:50.597+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-96] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.597+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-98] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+2026-05-26T22:37:50.597+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-92] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.597+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-94] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.598+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-95] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.599+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-93] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User: user_89, Result: 매진되었습니다.
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.599+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-97] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.599+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-94] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.600+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-96] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User: user_88, Result: 매진되었습니다.
+2026-05-26T22:37:50.599+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-95] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.600+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-93] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-26T22:37:50.599+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-98] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Concert ID: 1
+User ID: user_98
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.602+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-99] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.602+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-97] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User: user_90, Result: 매진되었습니다.
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+User: user_91, Result: 매진되었습니다.
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Concert ID: 1
+User ID: user_99
+User: user_93, Result: 매진되었습니다.
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+User: user_94, Result: 매진되었습니다.
+User: user_92, Result: 매진되었습니다.
+2026-05-26T22:37:50.606+09:00 TRACE 21568 --- [ticketing] [ol-4-thread-100] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+User: user_95, Result: 매진되었습니다.
+User: user_97, Result: 매진되었습니다.
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.607+09:00 TRACE 21568 --- [ticketing] [ool-4-thread-99] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.608+09:00 TRACE 21568 --- [ticketing] [ol-4-thread-100] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+User: user_96, Result: 매진되었습니다.
+reservedTickets: 101
+totalSeats: 100
+remainingSeats: -1
+User: user_98, Result: 매진되었습니다.
+User: user_99, Result: 매진되었습니다.
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.artist,
+        c1_0.available_seats,
+        c1_0.date,
+        c1_0.price,
+        c1_0.title,
+        c1_0.total_seats 
+    from
+        concert c1_0 
+    where
+        c1_0.id=?
+2026-05-26T22:37:50.616+09:00 TRACE 21568 --- [ticketing] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+Hibernate: 
+    /* <criteria> */ select
+        count(t1_0.id) 
+    from
+        ticket t1_0 
+    where
+        t1_0.concert_id=?
+2026-05-26T22:37:50.644+09:00 TRACE 21568 --- [ticketing] [           main] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+getReservedTickets - Concert ID: 1, Reserved Tickets: 101
+Reserved Tickets: 101
+]]></system-out>
+    <system-err><![CDATA[WARNING: A Java agent has been loaded dynamically (/Users/soyunlee/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.13/byte-buddy-agent-1.14.13.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+  </testcase>
+</testsuite>
